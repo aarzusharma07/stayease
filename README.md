@@ -697,7 +697,7 @@ The demo authentication model means that user identity is not cryptographically 
 
 | Decision | Reason | Production alternative |
 |---|---|---|
-| Mocked payments | Focus the assignment on the booking workflow | Stripe or similar gateway with webhook handling |
+| Mocked payments | Keep the project focused on the booking workflow | Stripe or similar gateway with webhook handling |
 | Demo role switching | Lets evaluators test guest and host flows without sign-up | JWT or session authentication with roles |
 | SQLite | No external server needed, easy setup | PostgreSQL with migrations |
 | Images stored as URLs | Simple and portable for a demo | Object storage (S3 or Cloudinary) with a CDN |
