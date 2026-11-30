@@ -12,8 +12,8 @@ import { Toaster } from "react-hot-toast";
 const inter = Inter({ subsets: ["latin"] });
 
 export const metadata: Metadata = {
-  title: "Airbnb | Holiday rentals, cabins, beach houses & more",
-  description: "Fullstack Airbnb web application clone built by Aarzu with Next.js, FastAPI, and SQLite.",
+  title: "StayEase | Find your next stay",
+  description: "StayEase is a full-stack stay booking platform built by Aarzu Sharma with Next.js, FastAPI, and SQLite.",
 };
 
 export default function RootLayout({
