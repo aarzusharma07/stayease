@@ -1,6 +1,6 @@
-# Airbnb Clone — Full-Stack Booking Platform
+# StayEase — Full-Stack Stay Booking Platform
 
-A marketplace-style booking platform built with a Next.js (TypeScript) frontend and a FastAPI backend backed by a relational SQLite database. Guests can discover properties, search and filter by destination, dates, guests, price and amenities, check date availability, and reserve a stay. Hosts can create, edit and delete listings and review bookings and revenue from a dashboard.
+StayEase is a marketplace-style booking platform built with a Next.js (TypeScript) frontend and a FastAPI backend backed by a relational SQLite database. Guests can discover properties, search and filter by destination, dates, guests, price and amenities, check date availability, and reserve a stay. Hosts can create, edit and delete listings and review bookings and revenue from a dashboard.
 
 The core of the system is the reservation workflow. Availability is derived from persisted booking records, and every reservation request is validated on the server against existing bookings before it is stored. Around that sit a relational data model with six tables, a modular FastAPI backend (routers, Pydantic schemas, SQLAlchemy models), host-side listing CRUD, wishlists, reviews, and an automated backend API test suite.
 
@@ -33,7 +33,7 @@ The application starts with seeded data (users, listings, images, bookings and r
 - [What I Would Improve for Production](#what-i-would-improve-for-production)
 - [Scalability Considerations](#scalability-considerations)
 - [Getting Started](#getting-started)
-- [Assignment Requirements](#assignment-requirements)
+- [Project Requirements](#project-requirements)
 - [Interview Talking Points](#interview-talking-points)
 - [Author](#author)
 
@@ -549,7 +549,7 @@ flowchart TD
 ## Project Structure
 
 ```text
-airbnb-fullstack-assignment/
+stayease/
 ├── backend/
 │   ├── app/
 │   │   ├── config.py
@@ -678,7 +678,7 @@ Seed data matters for evaluation because each feature, from search and availabil
 
 ## Security and Validation Considerations
 
-This is an assignment-level implementation. The table separates what is implemented from what a production system would require.
+This is the current project implementation. The table separates what is implemented from what a production system would require.
 
 | Area | Current implementation | Production requirement |
 |---|---|---|
@@ -798,7 +798,7 @@ python test_backend.py
 
 ---
 
-## Assignment Requirements
+## Project Requirements
 
 | Requirement | Status | Implementation |
 |---|---|---|
@@ -825,4 +825,4 @@ python test_backend.py
 ## Author
 
 Aarzu Sharma
-Full-stack assignment submission
+Creator & Developer: Aarzu Sharma
