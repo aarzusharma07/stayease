@@ -1,7 +1,7 @@
 services:
   # FastAPI Backend Service
   - type: web
-    name: airbnb-backend
+    name: stayease-backend
     runtime: python
     region: oregon
     plan: free
@@ -14,7 +14,7 @@ services:
 
   # Next.js Frontend Service
   - type: web
-    name: airbnb-frontend
+    name: stayease-frontend
     runtime: node
     region: oregon
     plan: free
