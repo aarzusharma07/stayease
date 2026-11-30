@@ -40,21 +40,21 @@ tags_metadata = [
 ]
 
 app = FastAPI(
-    title="Airbnb Clone REST API — By Aarzu",
+    title="StayEase REST API — By Aarzu",
     description="""
-## 🏨 Airbnb Marketplace & Booking Engine API
+## 🏡 StayEase Marketplace & Booking API
 
-A production-grade, asynchronous REST API powering the **Airbnb Clone** web application.
+A REST API powering the **StayEase** web application.
 
 ### 🛠️ Architecture & Tech Stack
 - **Framework**: Python 3.10+ with FastAPI
 - **ORM & Validation**: SQLAlchemy 2.0 + Pydantic v2
 - **Database**: SQLite with relational foreign keys, indexes, and cascades
 - **Collision Detection**: Algorithmic date-interval overlap query prevention
-- **Developer**: **Aarzu** (Fullstack SDE Assignment)
+- **Developer**: **Aarzu Sharma**
 
 ---
-*Built for hiring assignment evaluation. All endpoints support cross-origin requests.*
+*Built by Aarzu Sharma. All endpoints support cross-origin requests.*
     """,
     version="2.4.0-production",
     contact={
@@ -97,7 +97,7 @@ app.include_router(host.router, tags=["Host Management & CRUD"])
 @app.get("/", tags=["System & Demo Profiles"])
 def root():
     return {
-        "platform": "Airbnb Clone API",
+        "platform": "StayEase API",
         "developer": "Aarzu",
         "version": "2.4.0-production",
         "status": "online",
